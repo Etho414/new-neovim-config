@@ -4,14 +4,12 @@ vim.g.maplocalleader = ' '
 vim.o.tabstop = 4
 vim.o.shiftwidth = 4
 
--- Shell used for Neo-Term plugin
 vim.o.shell = 'C:\\Windows\\System32\\cmd.exe'
--- vim.o.shell = 'C:\\raylib\\w64devkit\\bin\\sh.exe'
 vim.g.have_nerd_font = true
 vim.opt.number = true
 vim.opt.mouse = 'a'
 
-vim.opt.guicursor = 'n:block,v:block,c:block,i:hor20' -- Set insert mode to use _ instead of block
+vim.opt.guicursor = 'n:block,v:block,c:block,i:hor20'
 vim.opt.showmode = false
 
 vim.opt.clipboard = 'unnamedplus'
@@ -24,7 +22,7 @@ vim.opt.ignorecase = true
 vim.opt.smartcase = true
 
 vim.opt.signcolumn = 'yes'
-vim.opt.updatetime = 30
+vim.opt.updatetime = 2
 
 vim.opt.timeoutlen = 300
 
@@ -36,14 +34,11 @@ vim.opt.listchars = { tab = '» ', trail = '·', nbsp = '␣' }
 
 vim.opt.inccommand = 'split'
 
--- Show which line your cursor is on
 vim.opt.cursorline = true
--- Do relative numbers
+
 vim.opt.relativenumber = true
 
--- Minimal number of screen lines to keep above and below the cursor.
 vim.opt.scrolloff = 7
-
--- Set highlight on search, but clear on pressing <Esc> in normal mode
 vim.opt.hlsearch = true
+
 

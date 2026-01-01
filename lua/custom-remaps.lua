@@ -7,9 +7,9 @@ vim.api.nvim_set_keymap('n', '<Left>', '<C-w>h', base_opt)
 vim.api.nvim_set_keymap('n', '<Right>', '<C-w>l', base_opt)
 
 
-
 vim.keymap.set('v', '<C-j>', ":m '>+1<CR>gv=gv")
 vim.keymap.set('v', '<C-k>', ":m '<-2<CR>gv=gv")
+
 
 vim.keymap.set('v', '<C-\\>', ':ToggleTerm')
 
@@ -22,23 +22,21 @@ vim.keymap.set('n', '<C-u>', '<C-u>zz')
 vim.keymap.set('n', 'n', 'nzzzv')
 vim.keymap.set('n', 'N', 'Nzzzv')
 
-vim.keymap.set('x', '<leader>p', '"_dP')
+vim.keymap.set('x', 'P', '"_dP')
 
-vim.keymap.set('n', '<leader>vy', 'ggyG', { desc = '[y] copy the whole buffer' })
+vim.keymap.set('n', '<leader>vy', "<cmd>%yank<cr>", { desc = '[y] copy the whole buffer' })
 
 vim.keymap.set('n', '<leader>S', [[:%s/\<<C-r><C-w>\>//gI<Left><Left><Left>]], { desc = 'Search and replace over keyword' })
 
 vim.keymap.set('n', ';', ':', { noremap = true })
 
+vim.keymap.set("n", "<leader>cd", "<cmd>lcd %:p:h<cr><cmd>pwd<cr>", { desc = "change cwd" })
 
-
-_G.generate_ctag = function() 
-	
-end
+--vim.keymap.set("n", "<leader>e", "<cmd>Neotree .", {desc = "Open neotree" })
 
 _G.etho = {
 	binds = {
-		neo_tree = {toggle = "<leader>e", close_tree = "\\"},
+		neo_tree = {toggle = "<leader>e",toggle_cwd = "<leader>E", close_tree = "\\"},
 		telescope = {
 			find_files = "<leader>sf",
 			grep_string = "<leader>sw",
